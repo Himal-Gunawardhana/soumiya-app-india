@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "712254973347",
+    "firebase_url": "https://soumiya-rehabx-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "soumiya-rehabx",
+    "storage_bucket": "soumiya-rehabx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712254973347:android:8d8da4c26a8b95c60b6616",
+        "android_client_info": {
+          "package_name": "soumiya.india"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC618i1Sdr17rfjlSOGSGgUiQxU37r_oXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
